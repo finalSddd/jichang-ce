@@ -1,6 +1,6 @@
 # 🚀 2026 翻墙机场与代理节点精选推荐 (持续更新)
 
-[![Last Updated](https://img.shields.io/badge/最近核验-2026--10-brightgreen.svg?style=flat-square)](https://jichangce.com/)
+[![Last Updated](https://img.shields.io/badge/最近核验-2026--12-brightgreen.svg?style=flat-square)](https://jichangce.com/)
 [![Status](https://img.shields.io/badge/节点监控-24h在线-blue.svg?style=flat-square)](https://jichangce.com/status/)
 [![Tools](https://img.shields.io/badge/在线工具-订阅清洗转换-orange.svg?style=flat-square)](https://jichangce.com/tools/)
 [![License](https://img.shields.io/badge/License-CC_BY--NC_4.0-lightgrey.svg?style=flat-square)](https://creativecommons.org/licenses/by-nc/4.0/)
@@ -16,6 +16,7 @@
 > * 📊 **[全网机场实时测速与 30 天在线率看板](https://jichangce.com/status/)** —— 24 小时自动化探测各服务商官网与主干节点丢包率。
 > * 🛠️ **[纯前端在线订阅转换与节点去重清洗工具](https://jichangce.com/tools/)** —— 浏览器本地运行，零 Token 上传泄露风险。
 > * 📖 **[2026 机场推荐 TOP15 深度长测榜单](https://jichangce.com/best-proxy-services-2026/)** —— 15 家主流服务商晚高峰 4K 播放、退款规则与设备限制长文。
+> * 🔬 **[线路连接实验室 · 全平台排错与协议资料库](https://xianlulab.com/)** —— 涵盖 [代理客户端官方下载](https://xianlulab.com/clients)、[链式住宅 IP 配置](https://xianlulab.com/proxies/dialer-proxy-residential-ip) 与 [小火箭 / OpenClash / Gemini / Netflix 分层排错](https://xianlulab.com/platforms)。
 
 ---
 
@@ -35,12 +36,14 @@
 
 | 梯队 | 机场名称 | 线路架构 | 参考门槛 | 晚高峰实测表现 | 特色与适用场景 | 详细评测 |
 | :---: | :--- | :--- | :--- | :--- | :--- | :---: |
-| **S 级** | **[TAG 机场](https://tagss.pro/#/auth/KXWONC41)** | 全线 IEPL 物理专线 | ¥114 / 月 (500G) | 丢包接近 0%，抖动 < 3ms | 全球 90+ 地区全覆盖，冷门片库与高端办公天花板 | [评测长文](https://jichangce.com/tag-airport/) |
+| **S 级** | **[TAG 机场](https://tagss.pro/#/auth/Xb9YBJQz)** | 330+ 线路 / Shadowsocks | ¥162/年 (200G) · ¥185/季 · ¥114/月 | 丢包接近 0%，流媒体/AI 全解锁 | **全球 100+ 国家/地区含卫星网络**，冷门片库与高端办公天花板（仅限大陆） | [资料对照](https://xianlulab.com/providers/tagss) · [长测](https://jichangce.com/tag-airport/) |
 | **S 级** | **[Nexitally 奶昔](https://nxonearth.com/signupbyemail.aspx?MemberCode=2c639838455842898b9072f0aefe231220260612145717)** | 顶级 2Gbps 专线 | ¥74.55 / 31天 (200G) | 单线程下行极快，晚高峰 8K 秒开 | 出口极纯净，画质极客与高端商务首选 | [评测长文](https://jichangce.com/nexitally/) |
-| **A 级** | **[Yue.to 悦通](https://my.yue.to/#/register?code=ljUrYpx4)** | BGP 高速优化中转 | **¥14.9 / 月 (1000G)** | 晚高峰 4K 稳定，Buffer > 30s | **大流量价格屠夫**，Pro 档配备真实家宽与 AI 专享 | [评测长文](https://jichangce.com/yue-to/) |
+| **A 级** | **[Yue.to 悦通](https://app.yue.to/r/CSmJHAlg)** | BGP 专线 + 家宽/Ai 节点 | **¥16.9起 / 月 (1000G)** · Travel ¥26.9起 | 晚高峰 4K 稳定，支持 YueLink 五端 | **大流量主力 + 一次性囤货包**，Pro 档自带家宽/Ai 节点，提供国内备用入口 | [资料对照](https://xianlulab.com/providers/yue-to) · [长测](https://jichangce.com/yue-to/) |
+| **A 级** | **[极速云 (Jisuyun)](https://web.jisujichang.net/#/register?code=9ThBhKrU)** | 大陆 BGP 中继 + IPLC | **¥12 / 月 (138G)** · 年付 ¥104 | 延迟低，适合日常主力与链式代理前置 | **不限个人名下同时在线设备数**，原生支持 Clash / 小火箭 / OpenClash | [资料对照](https://xianlulab.com/providers/jisuyun) |
 | **A 级** | **[CoffeeCloud 咖啡云](https://aicoffee.app/#/register?code=BrWuexEB)** | 自研 V-Ninja + 专线 | **¥12.5 / 月 (100G)** | 敏感时期抗封锁，首包 40ms | 入门试错成本极低，专属客户端免配置 | [评测长文](https://jichangce.com/coffeecloud/) |
-| **A 级** | **[无忧链接](https://346476w.worryfreeaff.com/#/?code=euroB24k)** | 全线 IPLC 专线 | ¥19 / 月 (100G) | VLESS 协议低延迟，无断流 | **完全不限设备数**，自研全平台 APP 一键直连 | [评测长文](https://jichangce.com/wuyoulianjie/) |
+| **A 级** | **[无忧链接](https://346476w.worryfreeaff.com/#/?code=aLFw1lW8)** | 全线 IPLC 专线 | ¥19 / 月 (100G) | 新 VLESS 协议低延迟，无断流 | **完全不限设备数**，自研全平台 APP 一键直连 | [资料对照](https://xianlulab.com/providers/wuyoulianjie) · [长测](https://jichangce.com/wuyoulianjie/) |
 | **A 级** | **[老猫云](https://laomaoyun.me/#/register?code=P1mO9X7Y)** | AnyTLS 透传专线 | 折合 ¥15 / 月 (¥45/季) | 电信网络极佳，无丢包 | 老牌分站，适合低预算寻找专线稳定体验 | [评测长文](https://jichangce.com/laomao-cloud/) |
+| **备用主力** | **[魔戒 (MoJie)](https://www.mojie.nl/#/register?code=ibjYAgAT)** | 全系一次性按量不限时 | **¥19.9 / 130G 不限时**（支持 ¥1 体验） | 永不过期月底不清零，不限同时在线 | 轻度日常、链式代理前置或主力外常驻故障转移备用首选 | [资料对照](https://xianlulab.com/providers/mojie) |
 | **B 级** | **[NiceCloud 耐思云](https://web.nicecloud.vip/#/register?code=N7T7K2yB)** | 全线专线中转 | ¥16.98 / 月 (90G) | 主流地区流畅，延迟低 | **支持流量不过期的按量买断包**，备用神器 | [评测长文](https://jichangce.com/nicecloud/) |
 | **B 级** | **[青云梯](https://web.qytcloud.net/#/register?code=hK0wR7nJ)** | IPLC 原生专线 | ¥25 / 月 (150G) | 2.5Gbps 带宽池，稳定 | 不限同时在线设备数，适合工作室与软路由 | [评测长文](https://jichangce.com/qingyunti/) |
 | **备用** | **[星链机场](https://www.xinglian.vip/#/register?code=Ww4k8Y7u)** | 优化直连/中转 | ¥9.99 / 年起 | 基础网页顺畅 | 极低成本保底备用，防单点失联 | [评测长文](https://jichangce.com/starlink-airport/) |
@@ -129,7 +132,12 @@ rules:
   - MATCH,🚀 故障转移
 ```
 
-更多进阶教程：
+更多进阶排错与选型教程：
+- [全平台代理客户端官方下载目录（Clash Verge Rev / 小火箭 / V2Box / FlClash / Nikki）](https://xianlulab.com/clients)
+- [链式代理前置机场选型与 Clash Verge / FlClash / 小火箭代理链配置](https://xianlulab.com/proxies/chained-proxy-transit-airport-selection)
+- [按量不限时流量包 vs 包月 BGP/IPLC 专线选型对照（魔戒 / 悦通 / 极速云）](https://xianlulab.com/proxies/pay-as-you-go-vs-monthly-iplc-airport)
+- [冷门国家节点（土耳其 / 阿根廷 / 100+ 国家含卫星网络）流媒体与 AI 解锁指南](https://xianlulab.com/proxies/global-100-countries-rare-region-nodes-guide)
+- [小火箭（Shadowrocket）“TLS 错误导致安全连接失败”6 步彻底修复](https://xianlulab.com/proxies/shadowrocket-tls-error-secure-connection-failed)
 - [Clash Verge Rev 解决 DNS 泄露与 TUN 虚拟网卡死锁](https://jichangce.com/clash-verge-rev-dns-leak-fix/)
 - [Mihomo Party JavaScript 进阶覆写脚本实战](https://jichangce.com/mihomo-party-setup-guide/)
 - [Claude 静态住宅 IP 链式代理 (Relay) 防封手册](https://jichangce.com/claude-anti-ban-guide/)
